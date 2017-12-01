@@ -1,8 +1,10 @@
 Welcome to the STAT425-final wiki!
 
 #Data:
-1. Population(including race) in different counties in IL
-2. Zillow real estate data
-3. Zillow rental data
-4. CPI
-5. room type       
+1. Population
+2. income
+3. crime
+4. employment
+5. Zillow real estate data
+6. Zillow rental data
+7. room type(1,2,3,4,5 or more)      
