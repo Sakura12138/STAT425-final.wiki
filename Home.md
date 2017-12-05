@@ -10,4 +10,7 @@ Welcome to the STAT425-final wiki!
 7. room type(1,2,3,4,5 or more)
 
 # data matrix
-| County or metro | population | income | crime | employment rate | room type | House price | rental price |       
+| County or metro | population | income | crime | employment rate | room type | House price |
+
+# data visualizaiton
+      
