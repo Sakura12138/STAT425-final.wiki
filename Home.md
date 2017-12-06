@@ -12,5 +12,6 @@ Welcome to the STAT425-final wiki!
 # data matrix
 | County or metro | population | income | crime | employment rate | room type | House price |
 
-# data visualizaiton
-      
+# data visualization
+map visualization  | done
+--------------------------
